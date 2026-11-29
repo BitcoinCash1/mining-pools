@@ -1755,4 +1755,14 @@
     "tags": ["/BlockSniper.ai/"],
     "link": "https://blocksniper.ai/"
   }
-]
+  {
+        "id": 231,
+        "name": "SoloMineLab",
+        "addresses": [
+          "bitcoincash:qptt2zun8dpc57q2z34z4grv8c6ymgrweuut55m33c"
+        ],
+        "tags": ["/SoloMineLabCom/"],
+        "link": "https://bch.solominelab.com/"
+      }
+    ]
+
