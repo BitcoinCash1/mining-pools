@@ -1761,5 +1761,12 @@
     "addresses": ["bitcoincash:qptt2zun8dpc57q2z34z4grv8c6ymgrweuut55m33c"],
     "tags": ["/SoloMineLabCom/"],
     "link": "https://bch.solominelab.com/"
+  },
+  {
+    "id": 232,
+    "name": "DwarfMiner",
+    "addresses": [],
+    "tags": ["/DwarfMiner/"],
+    "link": "https://dwarfminer.io/solo"
   }
 ]
